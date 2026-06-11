@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Left Speaking Bubble -->
+    <path
+        android:fillColor="#E1BEE7"
+        android:pathData="M 32,32 C 22.06,32 14,40.06 14,50 C 14,55.45 16.44,60.34 20.28,63.66 L 16.63,74.59 C 16.27,75.68 17.32,76.73 18.41,76.37 L 29.34,72.72 C 30.2,72.9 31.09,73 32,73 C 41.94,73 50,64.94 50,55 C 50,45.06 41.94,32 32,32 Z"/>
+        
+    <!-- Right Speaking Bubble (Overlapped) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 76,42 C 67.16,42 60,49.16 60,58 C 60,62.84 62.15,67.19 65.55,70.15 L 62.31,79.87 C 61.99,80.84 62.92,81.77 63.89,81.45 L 73.61,78.21 C 74.38,78.37 75.18,78.46 76,78.46 C 84.84,78.46 92,71.3 92,62.46 C 92,53.62 84.84,42 76,42 Z"/>
+
+    <!-- Inside Left: "A" character -->
+    <path
+        android:fillColor="#4A148C"
+        android:pathData="M 32.5,41 L 27.5,56 L 30.1,56 L 31.2,52.5 L 35.8,52.5 L 36.9,56 L 39.5,56 Z M 32,50 L 33.5,45 L 35,50 Z"/>
+
+    <!-- Inside Right: "文" (Han Character representing translation) -->
+    <path
+        android:fillColor="#311B92"
+        android:pathData="M 75.5,48.5 L 75.5,51 L 69.5,51 L 69.5,53.5 L 73.5,53.5 L 68.5,66.5 L 71,66.5 L 74.5,57.5 L 78.5,66.5 L 81,66.5 L 76.5,56 L 80.5,53.5 L 80.5,51 L 78.5,51 L 78.5,48.5 Z"/>
+        
+</vector>
